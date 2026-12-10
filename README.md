@@ -147,9 +147,7 @@ Errores corregidos:
   esa conexión en lugar de dejar el servidor bloqueado.
 - **Mensajes enormes:** el servidor limita el tamaño del mensaje recibido (`MAX_BUFFER`, 64 KB).
 
-## Video de avance
-
-[PEGAR AQUÍ EL ENLACE DEL VIDEO]
+## Video de avance 
 
 ## Licencia
 
