@@ -147,8 +147,6 @@ Errores corregidos:
   esa conexión en lugar de dejar el servidor bloqueado.
 - **Mensajes enormes:** el servidor limita el tamaño del mensaje recibido (`MAX_BUFFER`, 64 KB).
 
-## Video de avance 
-
 ## Licencia
 
 Este proyecto se distribuye bajo la licencia de código abierto **MIT** (ver el archivo `LICENSE`).
